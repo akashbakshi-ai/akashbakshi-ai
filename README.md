@@ -120,52 +120,11 @@
 
 ## 🧭 Experience
 
-| **When** | **Company** | **What I built** |
-| --- | --- | --- |
-| Jul 2025 – Present | **MM NovaTech** | Enterprise agentic AI platform on LangGraph for Canadian real estate, with MySQL memory and CRM-connected tool agents. |
-| Dec 2024 – Jun 2025 | **Solitaire Infosystem** | Real-time AI voice calling platform with Gemini Live, Twilio, barge-in detection and a Redis concurrency layer. |
-| Jan 2024 – Nov 2024 | **Jspider** | Production RAG with hybrid BM25 + embeddings, Jina reranking and an LLM-as-judge evaluation framework. |
-
----
-
-## 📊 GitHub Activity
-
-
-<div align="center">
-
-  <!-- GitHub Stats -->
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=Akashbakshi99&show_icons=true&hide_border=true&bg_color=070B1F&title_color=19D3FF&icon_color=FF2E97&text_color=EAF2FF"
-    alt="GitHub Statistics"
-  />
-
-  <!-- Top Languages -->
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99&layout=compact&hide_border=true&bg_color=070B1F&title_color=19D3FF&text_color=EAF2FF"
-    alt="Top Programming Languages"
-  />
-
-  <br/><br/>
-
-  <!-- GitHub Streak -->
-  <img
-    src="https://streak-stats.demolab.com?user=Akashbakshi99&hide_border=true&background=070B1F&ring=FF2E97&fire=FFD166&currStreakNum=EAF2FF&sideNums=EAF2FF&currStreakLabel=19D3FF&sideLabels=19D3FF&dates=8DA2C8"
-    alt="GitHub Contribution Streak"
-    width="70%"
-  />
-
-  <br/><br/>
-
-  <!-- Contribution Activity Graph -->
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Akashbakshi99&bg_color=070B1F&color=19D3FF&line=FF2E97&point=EAF2FF&area=true&hide_border=true"
-    alt="GitHub Contribution Activity"
-    width="100%"
-  />
-
-</div>
+| **Company** | **What I built** |
+| --- | --- |
+| **MM NovaTech** | Enterprise agentic AI platform on LangGraph for Canadian real estate, with MySQL memory and CRM-connected tool agents. |
+| **Solitaire Infosystem** | Real-time AI voice calling platform with Gemini Live, Twilio, barge-in detection and a Redis concurrency layer. |
+| **Jspider** | Production RAG with hybrid BM25 + embeddings, Jina reranking and an LLM-as-judge evaluation framework. |
 
 ---
 
