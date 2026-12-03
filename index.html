@@ -259,7 +259,7 @@ button.btn.p{color:#070b1f}
 
 <script>
 /* ===== EDIT THIS BLOCK ===== */
-const ME={github:"your-username",linkedin:"https://www.linkedin.com/in/your-profile",email:"akashbakshi.ai@gmail.com"};
+const ME={github:"akashbakshi99",linkedin:"https://www.linkedin.com/in/your-profile",email:"akashbakshi.ai@gmail.com"};
 const CH=[
  ["About","Hi, I’m the AI assistant for Akash Bakshi. Akash is an AI engineer who specializes in agentic AI, RAG systems, large language models and cloud-native deployments. He has nearly three years of experience building intelligent systems that run in production. He is based in Jammu, India, and open to roles anywhere in the world."],
  ["MM NovaTech","Right now, at MM NovaTech, Akash designed an enterprise agentic AI platform on LangGraph for Canadian real estate. It handles multi-turn conversations for property search, lead engagement and customer support across the country. He built persistent memory in MySQL, plus tool-augmented agents for email, scheduling, notifications and web search, all connected to an enterprise CRM. The result was thirty percent lower latency and a fifteen percent productivity boost for agents."],
@@ -312,7 +312,7 @@ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const gh="https://github.com/"+ME.github;
 const chips=a=>`<div class="chips">${a.map(s=>`<span class="chip">${esc(s)}</span>`).join("")}</div>`;
 $("#ghBtn").href=gh; $("#mail").href="mailto:"+ME.email; $("#mail").textContent=ME.email;
-$("#links").innerHTML=`<a href="${gh}" target="_blank" rel="noopener">GitHub</a><a href="${ME.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`;
+$("#links").innerHTML=`<a href="${gh}" target="_blank" rel="noopener">GitHub</a>${ME.linkedin.includes("your-profile")?"":`<a href="${ME.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`}`;
 $("#foot").textContent="© "+new Date().getFullYear()+" Akash Bakshi · Agentic AI Engineer";
 
 $("#jobs").innerHTML=JOBS.map((j,i)=>`<details${i===0?" open":""}><summary><div><h3>${j.co}</h3><small>${j.meta}</small></div><span class="pm" aria-hidden="true">+</span></summary>
@@ -416,7 +416,8 @@ $("#mq").innerHTML=`<div class="mq"><div>${row(STACK1)}</div></div><div class="m
         if(my!==tok)return;cap.textContent=part.trim();
         await new Promise(res=>{
           if(!synth){setTimeout(res,Math.max(1500,part.length*60));return}
-          const u=new SpeechSynthesisUtterance(part);u.lang="en-US";if(voice)u.voice=voice;u.pitch=1.05;u.onend=u.onerror=res;
+          const t0=Date.now(),wait=Math.max(1500,part.length*60);const done=()=>{const e=Date.now()-t0;if(e<Math.min(wait,part.length*20))setTimeout(res,wait-e);else res()};
+          const u=new SpeechSynthesisUtterance(part);u.lang="en-US";if(voice)u.voice=voice;u.pitch=1.05;u.onend=u.onerror=done;
           synth.speak(u);setTimeout(res,Math.max(6000,part.length*140));
         });
       }
