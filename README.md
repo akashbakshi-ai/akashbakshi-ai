@@ -37,7 +37,12 @@
 
 ### Contribution Activity
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Akashbakshi99&theme=github-compact&hide_border=true)](https://github.com/Akashbakshi99)
+
+## 📊 GitHub Activity
+
+### GitHub Contribution Activity
+
+[![GitHub Profile](https://img.shields.io/badge/View-GitHub_Contributions-181717?style=for-the-badge&logo=github)](https://github.com/Akashbakshi99)
 
 ### GitHub Streak
 
@@ -45,11 +50,9 @@
   <img src="https://streak-stats.demolab.com?user=Akashbakshi99&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### Top Programming Languages
+---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
+**[Explore My GitHub Profile](https://github.com/Akashbakshi99)**
 
 ---
 
