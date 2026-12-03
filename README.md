@@ -130,18 +130,40 @@
 
 ## 📊 GitHub Activity
 
+
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Akashbakshi99&show_icons=true&hide_border=true&bg_color=070B1F&title_color=19D3FF&icon_color=FF2E97&text_color=EAF2FF" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99&layout=compact&hide_border=true&bg_color=070B1F&title_color=19D3FF&text_color=EAF2FF" alt="Top languages" />
+  <!-- GitHub Stats -->
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=Akashbakshi99&show_icons=true&hide_border=true&bg_color=070B1F&title_color=19D3FF&icon_color=FF2E97&text_color=EAF2FF"
+    alt="GitHub Statistics"
+  />
 
-<br/>
+  <!-- Top Languages -->
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99&layout=compact&hide_border=true&bg_color=070B1F&title_color=19D3FF&text_color=EAF2FF"
+    alt="Top Programming Languages"
+  />
 
-<img src="https://streak-stats.demolab.com?user=Akashbakshi99&hide_border=true&background=070B1F&ring=FF2E97&fire=FFD166&currStreakNum=EAF2FF&sideNums=EAF2FF&currStreakLabel=19D3FF&sideLabels=19D3FF&dates=8DA2C8" alt="GitHub streak" />
+  <br/><br/>
 
-<br/>
+  <!-- GitHub Streak -->
+  <img
+    src="https://streak-stats.demolab.com?user=Akashbakshi99&hide_border=true&background=070B1F&ring=FF2E97&fire=FFD166&currStreakNum=EAF2FF&sideNums=EAF2FF&currStreakLabel=19D3FF&sideLabels=19D3FF&dates=8DA2C8"
+    alt="GitHub Contribution Streak"
+    width="70%"
+  />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akashbakshi99&bg_color=070B1F&color=19D3FF&line=FF2E97&point=EAF2FF&area=true&hide_border=true" alt="Contribution graph" width="100%" />
+  <br/><br/>
+
+  <!-- Contribution Activity Graph -->
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Akashbakshi99&bg_color=070B1F&color=19D3FF&line=FF2E97&point=EAF2FF&area=true&hide_border=true"
+    alt="GitHub Contribution Activity"
+    width="100%"
+  />
 
 </div>
 
