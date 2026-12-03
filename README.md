@@ -9,9 +9,10 @@
 
 ## 🚀 AI & Machine Learning Projects
 
-- [RAG Using LangChain & MCP](https://github.com/Akashbakshi99/RAG-Using-LangChain-MCP) — Production-grade RAG Q&A system using LangChain, FastAPI, and MCP.
-- [Insurance Prediction Application](https://github.com/Akashbakshi99/Insurance-Prediction-Application) — Predictive application using machine learning techniques.
-- [Restaurant Management System Using AI](https://github.com/Akashbakshi99/Restaurant-Management-System-Using-AI) — AI-powered system designed to streamline restaurant operations.
+- [AI CRM Automation](https://github.com/Akashbakshi99/AI_Crm_Automation) — AI-focused CRM automation project.
+- [Agentic RAG With MCP](https://github.com/Akashbakshi99/Agentic_Rag_With-MCP) — Production-grade RAG Q&A system using LangChain, FastAPI, and MCP.
+- [AI Insurance Prediction Application](https://github.com/Akashbakshi99/AI-Insurance-Prediction-Application) — Machine learning-based insurance prediction application.
+- [AI Restaurant Management System](https://github.com/Akashbakshi99/AI_Restaurant_Management_System) — AI-powered solution for restaurant management.
 - [AI Stock Price Prediction](https://github.com/Akashbakshi99/AI-Stock-Price-prediction) — Machine learning-based stock prediction and market trend analysis.
 
 ---
@@ -33,7 +34,15 @@
 
 ## 📊 GitHub Activity
 
-\<table>   \<tr>     \<td align="center">       \<a href="[https://git.io/streak-stats](https://git.io/streak-stats)">         \<img src="[https://streak-stats.demolab.com?user=Akashbakshi99&theme=dark&border_radius=7&mode=weekly](https://streak-stats.demolab.com?user=Akashbakshi99\&theme=dark\&border_radius=7\&mode=weekly)" alt="GitHub Streak" />       \</a>     \</td>     \<td align="center">       \<a href="[https://github.com/Akashbakshi99/github-readme-stats](https://github.com/Akashbakshi99/github-readme-stats)">         \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99&layout=compact&show_icons=true&theme=radical](https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99\&layout=compact\&show_icons=true\&theme=radical)" alt="Top Languages" />       \</a>     \</td>   \</tr> \</table>
+**Contribution Activity**
+
+
+
+**GitHub Streak & Top Languages**
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Akashbakshi99&theme=dark&hide_border=true](https://streak-stats.demolab.com?user=Akashbakshi99\&theme=dark\&hide_border=true)" alt="GitHub Streak" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99\&layout=compact\&theme=radical\&hide_border=true)" alt="Top Languages" /> \</p>
 
 ---
 
