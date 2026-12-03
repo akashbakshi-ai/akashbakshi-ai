@@ -32,17 +32,24 @@
 
 ---
 
+
 ## 📊 GitHub Activity
 
-**Contribution Activity**
+### Contribution Activity
 
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Akashbakshi99&theme=github-compact&hide_border=true)](https://github.com/Akashbakshi99)
 
+### GitHub Streak
 
-**GitHub Streak & Top Languages**
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Akashbakshi99&theme=dark&hide_border=true" alt="GitHub Streak" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Akashbakshi99&theme=dark&hide_border=true](https://streak-stats.demolab.com?user=Akashbakshi99\&theme=dark\&hide_border=true)" alt="GitHub Streak" /> \</p>
+### Top Programming Languages
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99\&layout=compact\&theme=radical\&hide_border=true)" alt="Top Languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashbakshi99&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
