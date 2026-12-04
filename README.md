@@ -3,16 +3,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Akash%20Bakshi&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20Engineer&descSize=24&descAlignY=60" alt="Akash Bakshi, Agentic AI Engineer" width="100%" />
 
-<a href="https://github.com/Akashbakshi99">
+<a href="https://github.com/akashbakshi-ai">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=19D3FF&center=true&vCenter=true&width=760&lines=Building+autonomous+AI+agents+%F0%9F%A4%96;Multi-agent+systems+with+LangGraph;Production+RAG+with+MCP+%26+FastAPI;Real-time+voice+AI+agents+%F0%9F%8E%99%EF%B8%8F;From+prototype+to+production+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
 <br/>
 
-<a href="https://akashbakshi99.github.io/Akashbakshi99/index.html"><img src="https://img.shields.io/badge/Live_Portfolio-Open-19D3FF?style=for-the-badge&logo=googlechrome&logoColor=070B1F&labelColor=070B1F" alt="Portfolio" /></a>
+<a href="https://akashbakshi-ai.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-Open-19D3FF?style=for-the-badge&logo=googlechrome&logoColor=070B1F&labelColor=070B1F" alt="Portfolio" /></a>
 <a href="mailto:akashbakshi.ai@gmail.com"><img src="https://img.shields.io/badge/Email-akashbakshi.ai@gmail.com-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
-<a href="https://github.com/Akashbakshi99"><img src="https://img.shields.io/github/followers/Akashbakshi99?label=Followers&style=for-the-badge&logo=github&color=7A5CFF&labelColor=070B1F" alt="Followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=Akashbakshi99&label=Profile+Views&style=for-the-badge&color=7A5CFF&labelColor=070B1F" alt="Profile views" />
+<a href="https://github.com/akashbakshi-ai"><img src="https://img.shields.io/github/followers/akashbakshi-ai?label=Followers&style=for-the-badge&logo=github&color=7A5CFF&labelColor=070B1F" alt="Followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=akashbakshi-ai&label=Profile+Views&style=for-the-badge&color=7A5CFF&labelColor=070B1F" alt="Profile views" />
 
 </div>
 
@@ -21,8 +21,42 @@
 <!-- ===== IMPACT ===== -->
 <div align="center">
 
-| 🏎️ **30%** | 🔎 **40%** | ⚡ **15%** | 🧩 **3** |
-| :---: | :---: | :---: | :---: |
+## 📈 Impact at a Glance
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <h1>⬇️ 30%</h1>
+      <b>Lower Latency</b><br/>
+      <sub>Enterprise LangGraph agent platform for Canadian real estate</sub><br/><br/>
+      <img src="https://img.shields.io/badge/MM_NovaTech-19D3FF?style=flat-square&labelColor=070B1F" />
+    </td>
+    <td align="center" valign="top" width="25%">
+      <h1>⚡ 40%</h1>
+      <b>Faster Retrieval</b><br/>
+      <sub>Production RAG with hybrid BM25 + embeddings and Jina reranking</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Jspider-7A5CFF?style=flat-square&labelColor=070B1F" />
+    </td>
+    <td align="center" valign="top" width="25%">
+      <h1>🚀 15%</h1>
+      <b>Agent Productivity Boost</b><br/>
+      <sub>Tool-calling agents automating real business workflows</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Agents_in_Production-FF2E97?style=flat-square&labelColor=070B1F" />
+    </td>
+    <td align="center" valign="top" width="25%">
+      <h1>🧩 3</h1>
+      <b>AI Systems Shipped</b><br/>
+      <sub>Agent platform · Real-time voice AI · Production RAG</sub><br/><br/>
+      <img src="https://img.shields.io/badge/3_Engineering_Roles-19D3FF?style=flat-square&labelColor=070B1F" />
+    </td>
+  </tr>
+</table>
+
+<sub>🏆 Prototype to production: agents, voice, and retrieval systems running in the real world.</sub>
+
+</div>
+
+---: | :---: | :---: | :---: |
 | lower latency on an enterprise agent platform | faster retrieval in a production RAG system | agent productivity boost | AI engineering roles shipped |
 
 </div>
@@ -39,43 +73,23 @@
 
 ---
 
-## 🚀 AI & Machine Learning Projects
+## 🚀 Agentic AI Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/Akashbakshi99/Agentic_Rag_With-MCP">Agentic RAG With MCP</a></h3>
-      Production-grade RAG Q&amp;A system using LangChain, FastAPI and MCP.<br/><br/>
+      <h3>🧠 <a href="https://github.com/akashbakshi-ai/Agentic_Rag_With-MCP">Agentic RAG With MCP</a></h3>
+      Production-grade agentic RAG Q&amp;A system using LangChain, FastAPI and MCP.<br/><br/>
       <img src="https://img.shields.io/badge/LangChain-19D3FF?style=flat-square&labelColor=070B1F" />
       <img src="https://img.shields.io/badge/FastAPI-7A5CFF?style=flat-square&labelColor=070B1F" />
       <img src="https://img.shields.io/badge/MCP-FF2E97?style=flat-square&labelColor=070B1F" />
     </td>
     <td width="50%" valign="top">
-      <h3>📞 <a href="https://github.com/Akashbakshi99/AI_Crm_Automation">AI CRM Automation</a></h3>
-      AI-focused CRM automation project.<br/><br/>
+      <h3>📞 <a href="https://github.com/akashbakshi-ai/AI_Crm_Automation">AI CRM Automation</a></h3>
+      AI agent-driven CRM automation project.<br/><br/>
       <img src="https://img.shields.io/badge/AI_Agents-19D3FF?style=flat-square&labelColor=070B1F" />
       <img src="https://img.shields.io/badge/Automation-7A5CFF?style=flat-square&labelColor=070B1F" />
       <img src="https://img.shields.io/badge/CRM-FF2E97?style=flat-square&labelColor=070B1F" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🍽️ <a href="https://github.com/Akashbakshi99/AI_Restaurant_Management_System">AI Restaurant Management System</a></h3>
-      AI-powered solution for restaurant management.<br/><br/>
-      <img src="https://img.shields.io/badge/AI-19D3FF?style=flat-square&labelColor=070B1F" />
-      <img src="https://img.shields.io/badge/Automation-7A5CFF?style=flat-square&labelColor=070B1F" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/Akashbakshi99/AI-Insurance-Prediction-Application">AI Insurance Prediction Application</a></h3>
-      Machine learning-based insurance prediction application.<br/><br/>
-      <img src="https://img.shields.io/badge/Machine_Learning-19D3FF?style=flat-square&labelColor=070B1F" />
-      <img src="https://img.shields.io/badge/Prediction-FF2E97?style=flat-square&labelColor=070B1F" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>📈 <a href="https://github.com/Akashbakshi99/AI-Stock-Price-prediction">AI Stock Price Prediction</a></h3>
-      Machine learning-based stock prediction and market trend analysis.
     </td>
   </tr>
 </table>
@@ -126,31 +140,13 @@
 | **Solitaire Infosystem** | Real-time AI voice calling platform with Gemini Live, Twilio, barge-in detection and a Redis concurrency layer. |
 | **Jspider** | Production RAG with hybrid BM25 + embeddings, Jina reranking and an LLM-as-judge evaluation framework. |
 
---- | --- | --- |
-| **MM NovaTech** | Enterprise agentic AI platform on LangGraph for Canadian real estate, with MySQL memory and CRM-connected tool agents. |
-| **Solitaire Infosystem** | Real-time AI voice calling platform with Gemini Live, Twilio, barge-in detection and a Redis concurrency layer. |
-| **Jspider** | Production RAG with hybrid BM25 + embeddings, Jina reranking and an LLM-as-judge evaluation framework. |
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Akashbakshi99&hide_border=true&background=070B1F&ring=FF2E97&fire=FFD166&currStreakNum=EAF2FF&sideNums=EAF2FF&currStreakLabel=19D3FF&sideLabels=19D3FF&dates=8DA2C8" alt="GitHub streak" />
-
-</div>
-
 ---
 
 ## 📈 AI Professional Highlights
 
 <div align="center">
 
-<a href="https://akashbakshi99.github.io/Akashbakshi99/index.html">
+<a href="https://akashbakshi-ai.github.io/">
   <img src="https://img.shields.io/badge/🟠_Open_My_Interactive_Dashboard-Talking_AI_Avatar_•_Agent_Skill_Map-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Open dashboard" />
 </a>
 
@@ -163,8 +159,8 @@
 <div align="center">
 
 <a href="mailto:akashbakshi.ai@gmail.com"><img src="https://img.shields.io/badge/Email_me-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
-<a href="https://github.com/Akashbakshi99"><img src="https://img.shields.io/badge/GitHub-19D3FF?style=for-the-badge&logo=github&logoColor=white&labelColor=070B1F" alt="GitHub" /></a>
-<a href="https://akashbakshi99.github.io/Akashbakshi99/index.html"><img src="https://img.shields.io/badge/Portfolio-7A5CFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=070B1F" alt="Portfolio" /></a>
+<a href="https://github.com/akashbakshi-ai"><img src="https://img.shields.io/badge/GitHub-19D3FF?style=for-the-badge&logo=github&logoColor=white&labelColor=070B1F" alt="GitHub" /></a>
+<a href="https://akashbakshi-ai.github.io/"><img src="https://img.shields.io/badge/Portfolio-7A5CFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=070B1F" alt="Portfolio" /></a>
 
 <br/><br/>
 
