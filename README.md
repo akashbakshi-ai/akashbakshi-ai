@@ -10,7 +10,7 @@
 <br/>
 
 <a href="https://akashbakshi-ai.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-Open-19D3FF?style=for-the-badge&logo=googlechrome&logoColor=070B1F&labelColor=070B1F" alt="Portfolio" /></a>
-<a href="mailto:akashbakshi.ai@gmail.com"><img src="https://img.shields.io/badge/Email-akashbakshi.ai@gmail.com-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akashbakshi.ai@gmail.com&amp;su=Hello%20Akash&amp;body=Hi%20Akash%2C%0A%0A"><img src="https://img.shields.io/badge/Email-akashbakshi.ai@gmail.com-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/akashbakshi-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B1F" alt="LinkedIn" /></a>
 
 </div>
@@ -130,57 +130,72 @@
 
 <div align="center">
 
-<b>💻 Core Coding</b><br/>
-<img src="https://skillicons.dev/icons?i=python,fastapi&perline=2" alt="Python and FastAPI" />
+<img src="https://cdn.simpleicons.org/googlecloud/19D3FF" height="38" alt="Google Cloud" title="Google Cloud" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/googlegemini/19D3FF" height="38" alt="Gemini" title="Gemini" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/anthropic/19D3FF" height="38" alt="Anthropic Claude" title="Anthropic Claude" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langchain/19D3FF" height="38" alt="LangChain" title="LangChain" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/pinecone/19D3FF" height="38" alt="Pinecone" title="Pinecone" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/twilio/19D3FF" height="38" alt="Twilio" title="Twilio" />&nbsp;&nbsp;&nbsp;
 
 <br/><br/>
 
-<b>☁️ Cloud AI Platforms</b><br/>
-<img src="https://skillicons.dev/icons?i=aws,gcp&perline=2" alt="AWS and GCP" /><br/>
-<img src="https://img.shields.io/badge/AWS_Bedrock-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Bedrock_AgentCore-7A5CFF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Bedrock_Agents-FF2E97?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/AWS_Strands_Agents-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Vertex_AI-7A5CFF?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Vertex_AI_Agent_Engine-FF2E97?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Google_ADK-19D3FF?style=for-the-badge&logo=google&logoColor=white&labelColor=070B1F" />
-
-<br/><br/>
-
-<b>🤖 Agent Frameworks & SDKs</b><br/>
-<img src="https://img.shields.io/badge/LangGraph-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/LangChain-7A5CFF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/OpenAI_Agents_SDK-FF2E97?style=for-the-badge&logo=openai&logoColor=white&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Claude_Agent_SDK-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/CrewAI-7A5CFF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/AutoGen-FF2E97?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/LlamaIndex-19D3FF?style=for-the-badge&labelColor=070B1F" />
-
-<br/><br/>
-
-<b>🔌 Protocols & Tooling</b><br/>
-<img src="https://img.shields.io/badge/MCP-FF2E97?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/A2A_Protocol-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Tool_Calling-7A5CFF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Structured_Outputs-FF2E97?style=for-the-badge&labelColor=070B1F" />
-
-<br/><br/>
-
-<b>🧠 Models, RAG & Memory</b><br/>
-<img src="https://img.shields.io/badge/OpenAI-7A5CFF?style=for-the-badge&logo=openai&logoColor=white&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Gemini-FF2E97?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Claude-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Pinecone-7A5CFF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Hybrid_RAG-FF2E97?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Agent_Memory-19D3FF?style=for-the-badge&labelColor=070B1F" />
-
-<br/><br/>
-
-<b>🎙️ Voice & Evaluation</b><br/>
-<img src="https://img.shields.io/badge/WebSockets-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Twilio-7A5CFF?style=for-the-badge&logo=twilio&logoColor=white&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Langfuse-FF2E97?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/LangSmith-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<table>
+  <tr>
+    <td align="right" valign="middle" width="22%"><b>💻 Core Coding</b></td>
+    <td align="left" valign="middle">
+      <img src="https://skillicons.dev/icons?i=python,fastapi&perline=2" alt="Python and FastAPI" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle" width="22%"><b>☁️ Cloud AI Platforms</b></td>
+    <td align="left" valign="middle">
+      <img src="https://skillicons.dev/icons?i=aws,gcp&perline=2" alt="AWS and GCP" /><br/>
+      <img src="https://img.shields.io/badge/AWS_Bedrock-19D3FF?style=for-the-badge&labelColor=070B1F" alt="AWS_Bedrock" />
+      <img src="https://img.shields.io/badge/Bedrock_AgentCore-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Bedrock_AgentCore" />
+      <img src="https://img.shields.io/badge/Bedrock_Agents-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Bedrock_Agents" />
+      <img src="https://img.shields.io/badge/AWS_Strands_Agents-19D3FF?style=for-the-badge&labelColor=070B1F" alt="AWS_Strands_Agents" />
+      <img src="https://img.shields.io/badge/Vertex_AI-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Vertex_AI" />
+      <img src="https://img.shields.io/badge/Vertex_AI_Agent_Engine-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Vertex_AI_Agent_Engine" />
+      <img src="https://img.shields.io/badge/Google_ADK-19D3FF?style=for-the-badge&labelColor=070B1F" alt="Google_ADK" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle" width="22%"><b>🤖 Agent Frameworks</b></td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/LangGraph-19D3FF?style=for-the-badge&labelColor=070B1F" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/LangChain-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="LangChain" />
+      <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-FF2E97?style=for-the-badge&labelColor=070B1F" alt="OpenAI_Agents_SDK" />
+      <img src="https://img.shields.io/badge/Claude_Agent_SDK-19D3FF?style=for-the-badge&labelColor=070B1F" alt="Claude_Agent_SDK" />
+      <img src="https://img.shields.io/badge/CrewAI-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="CrewAI" />
+      <img src="https://img.shields.io/badge/AutoGen-FF2E97?style=for-the-badge&labelColor=070B1F" alt="AutoGen" />
+      <img src="https://img.shields.io/badge/LlamaIndex-19D3FF?style=for-the-badge&labelColor=070B1F" alt="LlamaIndex" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle" width="22%"><b>🔌 Protocols & Tooling</b></td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/MCP-19D3FF?style=for-the-badge&labelColor=070B1F" alt="MCP" />
+      <img src="https://img.shields.io/badge/A2A_Protocol-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="A2A_Protocol" />
+      <img src="https://img.shields.io/badge/Tool_Calling-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Tool_Calling" />
+      <img src="https://img.shields.io/badge/Structured_Outputs-19D3FF?style=for-the-badge&labelColor=070B1F" alt="Structured_Outputs" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle" width="22%"><b>🧠 Models, RAG & Memory</b></td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/OpenAI-19D3FF?style=for-the-badge&labelColor=070B1F" alt="OpenAI" />
+      <img src="https://img.shields.io/badge/Gemini-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Gemini" />
+      <img src="https://img.shields.io/badge/Claude-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Claude" />
+      <img src="https://img.shields.io/badge/Pinecone-19D3FF?style=for-the-badge&labelColor=070B1F" alt="Pinecone" />
+      <img src="https://img.shields.io/badge/Hybrid_RAG-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Hybrid_RAG" />
+      <img src="https://img.shields.io/badge/Agent_Memory-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Agent_Memory" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle" width="22%"><b>🎙️ Voice & Evaluation</b></td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/WebSockets-19D3FF?style=for-the-badge&labelColor=070B1F" alt="WebSockets" />
+      <img src="https://img.shields.io/badge/Twilio-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Twilio" />
+      <img src="https://img.shields.io/badge/Langfuse-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Langfuse" />
+      <img src="https://img.shields.io/badge/LangSmith-19D3FF?style=for-the-badge&labelColor=070B1F" alt="LangSmith" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -228,12 +243,16 @@
 
 <div align="center">
 
-<a href="mailto:akashbakshi.ai@gmail.com"><img src="https://img.shields.io/badge/Email_me-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akashbakshi.ai@gmail.com&amp;su=Hello%20Akash&amp;body=Hi%20Akash%2C%0A%0A"><img src="https://img.shields.io/badge/Email_me-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/akashbakshi-ai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B1F" alt="LinkedIn" /></a>
 <a href="https://github.com/akashbakshi-ai"><img src="https://img.shields.io/badge/GitHub-19D3FF?style=for-the-badge&logo=github&logoColor=white&labelColor=070B1F" alt="GitHub" /></a>
 <a href="https://akashbakshi-ai.github.io/"><img src="https://img.shields.io/badge/Portfolio-7A5CFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=070B1F" alt="Portfolio" /></a>
 
 <br/><br/>
+
+<sub>Not on Gmail? <a href="mailto:akashbakshi.ai@gmail.com">Open your default mail app</a> instead.</sub>
+
+<br/>
 
 ### *Building Intelligent Agents. Engineering Real-World AI Solutions.*
 
