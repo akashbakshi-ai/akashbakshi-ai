@@ -1,7 +1,7 @@
 <!-- ===== HEADER ===== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Akash%20Bakshi&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20Engineer&descSize=24&descAlignY=60" alt="Akash Bakshi, Agentic AI Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:19D3FF,50:7A5CFF,100:FF2E97&height=240&section=header&text=Akash%20Bakshi&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20Engineer&descSize=24&descAlignY=60" alt="Akash Bakshi, Agentic AI Engineer" width="100%" />
 
 <a href="https://github.com/akashbakshi-ai">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=19D3FF&center=true&vCenter=true&width=760&lines=Building+autonomous+AI+agents+%F0%9F%A4%96;Multi-agent+systems+with+LangGraph;Production+RAG+with+MCP+%26+FastAPI;Real-time+voice+AI+agents+%F0%9F%8E%99%EF%B8%8F;From+prototype+to+production+%F0%9F%9A%80" alt="Typing animation" />
@@ -9,6 +9,7 @@
 
 <br/>
 
+<a href="https://akashbakshi-ai.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-Open-19D3FF?style=for-the-badge&logo=googlechrome&logoColor=070B1F&labelColor=070B1F" alt="Portfolio" /></a>
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akashbakshi.ai@gmail.com&amp;su=Hello%20Akash&amp;body=Hi%20Akash%2C%0A%0A"><img src="https://img.shields.io/badge/Email-akashbakshi.ai@gmail.com-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/akashbakshi-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B1F" alt="LinkedIn" /></a>
 
@@ -165,6 +166,18 @@
 
 ---
 
+## 📈 AI Professional Highlights
+
+<div align="center">
+
+<a href="https://akashbakshi-ai.github.io/">
+  <img src="https://img.shields.io/badge/Open_My_Live_Portfolio-Talking_AI_Avatar_%E2%80%A2_Agent_Skill_Map-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Open portfolio" />
+</a>
+
+</div>
+
+---
+
 ## 📫 Let's Connect!
 
 <div align="center">
@@ -172,6 +185,7 @@
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akashbakshi.ai@gmail.com&amp;su=Hello%20Akash&amp;body=Hi%20Akash%2C%0A%0A"><img src="https://img.shields.io/badge/Email_me-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/akashbakshi-ai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B1F" alt="LinkedIn" /></a>
 <a href="https://github.com/akashbakshi-ai"><img src="https://img.shields.io/badge/GitHub-19D3FF?style=for-the-badge&logo=github&logoColor=white&labelColor=070B1F" alt="GitHub" /></a>
+<a href="https://akashbakshi-ai.github.io/"><img src="https://img.shields.io/badge/Portfolio-7A5CFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=070B1F" alt="Portfolio" /></a>
 
 <br/><br/>
 
@@ -181,6 +195,6 @@
 
 ### *Building Intelligent Agents. Engineering Real-World AI Solutions.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,50:7A5CFF,100:19D3FF&height=150&section=footer&text=Thanks%20for%20visiting&fontSize=26&fontColor=ffffff&fontAlignY=68" width="100%" alt="" />
 
 </div>
