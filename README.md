@@ -84,22 +84,167 @@
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,nextjs,aws,docker,git,postgres,mysql,redis,githubactions&perline=11" alt="Tech icons" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,postgres,redis,docker,kubernetes,aws,azure,gcp,terraform,kafka,spark,pytorch,tensorflow,grafana,prometheus&perline=17" alt="Tech icons" />
 
 <br/><br/>
 
+<!-- Agent Frameworks -->
 <img src="https://img.shields.io/badge/LangGraph-19D3FF?style=for-the-badge&labelColor=070B1F" />
 <img src="https://img.shields.io/badge/LangChain-7A5CFF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/MCP-FF2E97?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Pinecone-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/OpenAI-7A5CFF?style=for-the-badge&logo=openai&logoColor=white&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Gemini-FF2E97?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/WebSockets-19D3FF?style=for-the-badge&labelColor=070B1F" />
-<img src="https://img.shields.io/badge/Twilio-7A5CFF?style=for-the-badge&logo=twilio&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/LlamaIndex-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/AutoGen-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/CrewAI-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Semantic%20Kernel-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Microsoft%20Agent%20Framework-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Pydantic%20AI-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Mastra-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Haystack-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/DSPy-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/smolagents-FF2E97?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Agno-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Instructor-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Outlines-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Claude%20Agent%20SDK-19D3FF?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/OpenAI%20Agents%20SDK-7A5CFF?style=for-the-badge&logo=openai&logoColor=white&labelColor=070B1F" />
 
-</div>
+<br/><br/>
+
+<!-- Protocols -->
+<img src="https://img.shields.io/badge/MCP-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/A2A-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/AG--UI-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/AGENTS.md-FF2E97?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Foundation Models -->
+<img src="https://img.shields.io/badge/OpenAI-19D3FF?style=for-the-badge&logo=openai&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Claude-7A5CFF?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Gemini-FF2E97?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Llama-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Mistral-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- RAG, Search & Vector -->
+<img src="https://img.shields.io/badge/Pinecone-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Qdrant-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/pgvector-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Milvus-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/OpenSearch-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/HNSW-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/IVF-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Docling-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Unstructured-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/LlamaParse-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/RAGAS-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/GraphRAG-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Stardog-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Apache%20Jena-19D3FF?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Agent Memory -->
+<img src="https://img.shields.io/badge/Letta-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Mem0-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Zep-19D3FF?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Data Platforms -->
+<img src="https://img.shields.io/badge/Databricks-7A5CFF?style=for-the-badge&logo=databricks&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Snowflake-FF2E97?style=for-the-badge&logo=snowflake&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/BigQuery-19D3FF?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- ML & Inference -->
+<img src="https://img.shields.io/badge/vLLM-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Ollama-FF2E97?style=for-the-badge&logo=ollama&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/TensorRT--LLM-19D3FF?style=for-the-badge&logo=nvidia&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Triton-7A5CFF?style=for-the-badge&logo=nvidia&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/NVIDIA%20NIM-FF2E97?style=for-the-badge&logo=nvidia&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/NeMo%20Guardrails-19D3FF?style=for-the-badge&logo=nvidia&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Cloud & AI Platforms -->
+<img src="https://img.shields.io/badge/Azure%20OpenAI-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Azure%20AI%20Foundry-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Copilot%20Studio-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/AWS%20Bedrock-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Bedrock%20AgentCore-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Strands%20Agents-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/SageMaker-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Lambda-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Step%20Functions-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/DynamoDB-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Vertex%20AI-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Google%20ADK-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Enterprise Platforms -->
+<img src="https://img.shields.io/badge/watsonx-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Agentforce-19D3FF?style=for-the-badge&logo=salesforce&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Oracle%20AI%20Agent%20Studio-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/SAP%20Joule-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/ServiceNow-19D3FF?style=for-the-badge&logo=servicenow&logoColor=white&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Low-Code Builders -->
+<img src="https://img.shields.io/badge/n8n-7A5CFF?style=for-the-badge&logo=n8n&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Dify-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Langflow-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Flowise-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Infrastructure & Streaming -->
+<img src="https://img.shields.io/badge/Temporal-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Inngest-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/E2B-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Modal-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Daytona-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Browserbase-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Playwright-FF2E97?style=for-the-badge&logo=playwright&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/CloudFormation-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Bicep-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/WebSockets-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/SSE-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/gRPC-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/LiteLLM-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Portkey-19D3FF?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Observability & Evals -->
+<img src="https://img.shields.io/badge/OpenTelemetry-7A5CFF?style=for-the-badge&logo=opentelemetry&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Langfuse-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/LangSmith-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Arize%20Phoenix-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Braintrust-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/W%26B%20Weave-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/SWE--bench-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/tau--bench-FF2E97?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Coding Agents -->
+<img src="https://img.shields.io/badge/Claude%20Code-19D3FF?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Cursor-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Kiro-FF2E97?style=for-the-badge&labelColor=070B1F" />
+
+<br/><br/>
+
+<!-- Real-Time Voice -->
+<img src="https://img.shields.io/badge/WebRTC-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/LiveKit-7A5CFF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Pipecat-FF2E97?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/Deepgram-19D3FF?style=for-the-badge&labelColor=070B1F" />
+<img src="https://img.shields.io/badge/ElevenLabs-7A5CFF?style=for-the-badge&labelColor=070B1F" />
 
 ---
 
