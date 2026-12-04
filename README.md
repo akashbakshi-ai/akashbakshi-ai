@@ -9,7 +9,6 @@
 
 <br/>
 
-<a href="https://akashbakshi-ai.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-Open-19D3FF?style=for-the-badge&logo=googlechrome&logoColor=070B1F&labelColor=070B1F" alt="Portfolio" /></a>
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akashbakshi.ai@gmail.com&amp;su=Hello%20Akash&amp;body=Hi%20Akash%2C%0A%0A"><img src="https://img.shields.io/badge/Email-akashbakshi.ai@gmail.com-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/akashbakshi-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B1F" alt="LinkedIn" /></a>
 
@@ -128,40 +127,15 @@
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-<table>
-  <tr>
-    <td align="left" valign="top" width="28%"><b>💻 Core Coding</b></td>
-    <td align="left" valign="top"><b>🐍 Python</b> &nbsp;·&nbsp; <b>⚡ FastAPI</b></td>
-  </tr>
-  <tr>
-    <td align="left" valign="top" width="28%"><b>☁️ Cloud AI Platforms</b></td>
-    <td align="left" valign="top"><b>🟧 AWS Bedrock</b> &nbsp;·&nbsp; <b>🧱 Bedrock AgentCore</b> &nbsp;·&nbsp; <b>🤖 Bedrock Agents</b> &nbsp;·&nbsp; <b>🧬 AWS Strands Agents</b> &nbsp;·&nbsp; <b>🔷 Vertex AI</b> &nbsp;·&nbsp; <b>🚀 Vertex AI Agent Engine</b> &nbsp;·&nbsp; <b>🧩 Google ADK</b></td>
-  </tr>
-  <tr>
-    <td align="left" valign="top" width="28%"><b>🕸️ Agent Frameworks</b></td>
-    <td align="left" valign="top"><b>🕸️ LangGraph</b> &nbsp;·&nbsp; <b>🔗 LangChain</b> &nbsp;·&nbsp; <b>🛠️ OpenAI Agents SDK</b> &nbsp;·&nbsp; <b>🧠 Claude Agent SDK</b> &nbsp;·&nbsp; <b>👥 CrewAI</b> &nbsp;·&nbsp; <b>🔄 AutoGen</b> &nbsp;·&nbsp; <b>📚 LlamaIndex</b></td>
-  </tr>
-  <tr>
-    <td align="left" valign="top" width="28%"><b>👥 Multi-Agent Systems</b></td>
-    <td align="left" valign="top"><b>🎛️ Orchestrator-Worker</b> &nbsp;·&nbsp; <b>🔀 Agent Handoffs</b> &nbsp;·&nbsp; <b>🗺️ Planner-Executor</b> &nbsp;·&nbsp; <b>🙋 Human-in-the-Loop</b> &nbsp;·&nbsp; <b>🧠 State Management</b></td>
-  </tr>
-  <tr>
-    <td align="left" valign="top" width="28%"><b>🔌 Protocols & Tooling</b></td>
-    <td align="left" valign="top"><b>🔌 MCP</b> &nbsp;·&nbsp; <b>🤝 A2A</b> &nbsp;·&nbsp; <b>🧰 Tool Calling</b> &nbsp;·&nbsp; <b>📐 Structured Outputs</b></td>
-  </tr>
-  <tr>
-    <td align="left" valign="top" width="28%"><b>🧠 Models, RAG & Memory</b></td>
-    <td align="left" valign="top"><b>✨ OpenAI</b> &nbsp;·&nbsp; <b>♊ Gemini</b> &nbsp;·&nbsp; <b>🟠 Claude</b> &nbsp;·&nbsp; <b>🌲 Pinecone</b> &nbsp;·&nbsp; <b>🔎 Hybrid RAG</b> &nbsp;·&nbsp; <b>💾 Agent Memory</b></td>
-  </tr>
-  <tr>
-    <td align="left" valign="top" width="28%"><b>📡 Streaming & Evaluation</b></td>
-    <td align="left" valign="top"><b>🌐 WebSockets</b> &nbsp;·&nbsp; <b>📊 Langfuse</b> &nbsp;·&nbsp; <b>🧪 LangSmith</b></td>
-  </tr>
-</table>
-
-</div>
+| **Category** | **Technologies** |
+| --- | --- |
+| **Core Coding** | `Python` · `FastAPI` |
+| **Cloud AI Platforms** | `AWS Bedrock` · `Bedrock AgentCore` · `Bedrock Agents` · `AWS Strands Agents` · `Vertex AI` · `Vertex AI Agent Engine` · `Google ADK` |
+| **Agent Frameworks** | `LangGraph` · `LangChain` · `OpenAI Agents SDK` · `Claude Agent SDK` · `CrewAI` · `AutoGen` · `LlamaIndex` |
+| **Multi-Agent Systems** | `Orchestrator-Worker` · `Agent Handoffs` · `Planner-Executor` · `Human-in-the-Loop` · `State Management` |
+| **Protocols & Tooling** | `MCP` · `A2A` · `Tool Calling` · `Structured Outputs` |
+| **Models, RAG & Memory** | `OpenAI` · `Gemini` · `Claude` · `Pinecone` · `Hybrid RAG` · `Agent Memory` |
+| **Streaming & Evaluation** | `WebSockets` · `Langfuse` · `LangSmith` |
 
 ---
 
@@ -169,15 +143,15 @@
 
 | **Area** | **Skills & Tools** | **Focus** |
 | --- | --- | --- |
-| 🤖 **Agentic AI** | LangGraph, LangChain, AI Agents | Autonomous agents and intelligent workflows. |
-| ✨ **LLMs & Generative AI** | GPT, Gemini, Transformers | Building LLM-powered applications. |
-| 📚 **RAG & Knowledge Systems** | Pinecone, Embeddings, Vector Search | Context-aware AI systems. |
-| 🕸️ **Multi-Agent Systems** | Agent Orchestration, Tool Calling | Collaborative agents and automated decision-making. |
-| 🔌 **Agent Protocols** | MCP, A2A, Tool Calling | Interoperable agents and tool ecosystems. |
-| ⚡ **AI Backend Engineering** | Python, FastAPI, WebSockets | Scalable, asynchronous AI applications. |
-| 🗄️ **Data & Databases** | PostgreSQL, MySQL, Redis | Data management, memory, and application state. |
-| ☁️ **Cloud AI Platforms** | AWS Bedrock, Bedrock AgentCore, Strands Agents, Vertex AI, Google ADK | Building and deploying production agents on AWS and GCP. |
-| 🧩 **AI Product Development** | Automation, API Integration, System Design | Building practical AI-driven solutions. |
+| **Agentic AI** | LangGraph, LangChain, AI Agents | Autonomous agents and intelligent workflows. |
+| **LLMs & Generative AI** | GPT, Gemini, Transformers | Building LLM-powered applications. |
+| **RAG & Knowledge Systems** | Pinecone, Embeddings, Vector Search | Context-aware AI systems. |
+| **Multi-Agent Systems** | Agent Orchestration, Tool Calling | Collaborative agents and automated decision-making. |
+| **Agent Protocols** | MCP, A2A, Tool Calling | Interoperable agents and tool ecosystems. |
+| **AI Backend Engineering** | Python, FastAPI, WebSockets | Scalable, asynchronous AI applications. |
+| **Data & Databases** | PostgreSQL, MySQL, Redis | Data management, memory, and application state. |
+| **Cloud AI Platforms** | AWS Bedrock, Bedrock AgentCore, Strands Agents, Vertex AI, Google ADK | Building and deploying production agents on AWS and GCP. |
+| **AI Product Development** | Automation, API Integration, System Design | Building practical AI-driven solutions. |
 
 ---
 
@@ -191,18 +165,6 @@
 
 ---
 
-## 📈 AI Professional Highlights
-
-<div align="center">
-
-<a href="https://akashbakshi-ai.github.io/">
-  <img src="https://img.shields.io/badge/🟠_Open_My_Interactive_Dashboard-Talking_AI_Avatar_•_Agent_Skill_Map-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Open dashboard" />
-</a>
-
-</div>
-
----
-
 ## 📫 Let's Connect!
 
 <div align="center">
@@ -210,7 +172,6 @@
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akashbakshi.ai@gmail.com&amp;su=Hello%20Akash&amp;body=Hi%20Akash%2C%0A%0A"><img src="https://img.shields.io/badge/Email_me-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B1F" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/akashbakshi-ai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B1F" alt="LinkedIn" /></a>
 <a href="https://github.com/akashbakshi-ai"><img src="https://img.shields.io/badge/GitHub-19D3FF?style=for-the-badge&logo=github&logoColor=white&labelColor=070B1F" alt="GitHub" /></a>
-<a href="https://akashbakshi-ai.github.io/"><img src="https://img.shields.io/badge/Portfolio-7A5CFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=070B1F" alt="Portfolio" /></a>
 
 <br/><br/>
 
