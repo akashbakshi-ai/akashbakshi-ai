@@ -44,9 +44,9 @@
       <img src="https://img.shields.io/badge/MM_NovaTech-FF2E97?style=flat-square&labelColor=070B1F" />
     </td>
     <td align="center" valign="top" width="25%">
-      <h1>🧩 3</h1>
-      <b>AI Systems Shipped</b><br/>
-      <sub>Agent platform · Real-time voice AI · Production RAG</sub><br/><br/>
+      <h1>🧩 10+</h1>
+      <b>AI Projects Built</b><br/>
+      <sub>Agents · Voice AI · RAG · Generative AI, from prototype to production</sub><br/><br/>
       <img src="https://img.shields.io/badge/3_Engineering_Roles-19D3FF?style=flat-square&labelColor=070B1F" />
     </td>
   </tr>
