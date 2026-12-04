@@ -40,8 +40,8 @@
     <td align="center" valign="top" width="25%">
       <h1>🚀 15%</h1>
       <b>Agent Productivity Boost</b><br/>
-      <sub>Tool-calling agents automating real business workflows</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Agents_in_Production-FF2E97?style=flat-square&labelColor=070B1F" />
+      <sub>CRM-integrated tool agents for email, scheduling and lead management</sub><br/><br/>
+      <img src="https://img.shields.io/badge/MM_NovaTech-FF2E97?style=flat-square&labelColor=070B1F" />
     </td>
     <td align="center" valign="top" width="25%">
       <h1>🧩 3</h1>
@@ -53,11 +53,6 @@
 </table>
 
 <sub>🏆 Prototype to production: agents, voice, and retrieval systems running in the real world.</sub>
-
-</div>
-
----: | :---: | :---: | :---: |
-| lower latency on an enterprise agent platform | faster retrieval in a production RAG system | agent productivity boost | AI engineering roles shipped |
 
 </div>
 
@@ -73,10 +68,36 @@
 
 ---
 
-## 🚀 Agentic AI Projects
+## 🚀 Agentic AI & GenAI Projects
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <h3>🏠 Agentic AI Real Estate Chatbot</h3>
+      Enterprise LangGraph platform for nationwide Canadian property search, lead engagement and multi-turn customer assistance. Persistent MySQL memory plus CRM-connected tool agents for email, scheduling, notifications and web search.<br/><br/>
+      <img src="https://img.shields.io/badge/LangGraph-19D3FF?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/GPT--4o-7A5CFF?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/FastAPI-FF2E97?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/MySQL-19D3FF?style=flat-square&labelColor=070B1F" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ Agentic GitHub Development Agent</h3>
+      Autonomous agent that turns natural-language client requests into planned, multi-step code changes: reads GitHub repos, edits code and deploys to live sites. Queue-based task processing with Redis.<br/><br/>
+      <img src="https://img.shields.io/badge/Claude_API-19D3FF?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/GitHub_OAuth-7A5CFF?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/FastAPI-FF2E97?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/Redis-19D3FF?style=flat-square&labelColor=070B1F" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ Autonomous AWS EC2 Agent</h3>
+      Engineering agent that securely connects to client EC2 environments via OAuth, finds the right files and deployment locations, modifies the website and deploys changes live from plain-English instructions.<br/><br/>
+      <img src="https://img.shields.io/badge/AWS_EC2-19D3FF?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/OAuth_2.0-7A5CFF?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/AI_Agents-FF2E97?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/FastAPI-19D3FF?style=flat-square&labelColor=070B1F" />
+    </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/akashbakshi-ai/Agentic_Rag_With-MCP">Agentic RAG With MCP</a></h3>
       Production-grade agentic RAG Q&amp;A system using LangChain, FastAPI and MCP.<br/><br/>
@@ -84,12 +105,22 @@
       <img src="https://img.shields.io/badge/FastAPI-7A5CFF?style=flat-square&labelColor=070B1F" />
       <img src="https://img.shields.io/badge/MCP-FF2E97?style=flat-square&labelColor=070B1F" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📞 <a href="https://github.com/akashbakshi-ai/AI_Crm_Automation">AI CRM Automation</a></h3>
       AI agent-driven CRM automation project.<br/><br/>
       <img src="https://img.shields.io/badge/AI_Agents-19D3FF?style=flat-square&labelColor=070B1F" />
       <img src="https://img.shields.io/badge/Automation-7A5CFF?style=flat-square&labelColor=070B1F" />
       <img src="https://img.shields.io/badge/CRM-FF2E97?style=flat-square&labelColor=070B1F" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 Generative AI Image Template Engine</h3>
+      Fully on-premise generation pipeline: self-hosted Flux for images and Qwen 2.5 122B for dynamic HTML templates and text, served through a low-latency FastAPI backend.<br/><br/>
+      <img src="https://img.shields.io/badge/Flux-19D3FF?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/Qwen_2.5_122B-7A5CFF?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/FastAPI-FF2E97?style=flat-square&labelColor=070B1F" />
+      <img src="https://img.shields.io/badge/Prompt_Engineering-19D3FF?style=flat-square&labelColor=070B1F" />
     </td>
   </tr>
 </table>
