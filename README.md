@@ -130,70 +130,34 @@
 
 <div align="center">
 
-<img src="https://cdn.simpleicons.org/googlecloud/19D3FF" height="38" alt="Google Cloud" title="Google Cloud" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/googlegemini/19D3FF" height="38" alt="Gemini" title="Gemini" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/anthropic/19D3FF" height="38" alt="Anthropic Claude" title="Anthropic Claude" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langchain/19D3FF" height="38" alt="LangChain" title="LangChain" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/pinecone/19D3FF" height="38" alt="Pinecone" title="Pinecone" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/twilio/19D3FF" height="38" alt="Twilio" title="Twilio" />&nbsp;&nbsp;&nbsp;
-
-<br/><br/>
-
 <table>
   <tr>
-    <td align="right" valign="middle" width="22%"><b>💻 Core Coding</b></td>
-    <td align="left" valign="middle">
-      <img src="https://skillicons.dev/icons?i=python,fastapi&perline=2" alt="Python and FastAPI" />
-    </td>
+    <td align="left" valign="top" width="28%"><b>💻 Core Coding</b></td>
+    <td align="left" valign="top"><b>🐍 Python</b> &nbsp;·&nbsp; <b>⚡ FastAPI</b></td>
   </tr>
   <tr>
-    <td align="right" valign="middle" width="22%"><b>☁️ Cloud AI Platforms</b></td>
-    <td align="left" valign="middle">
-      <img src="https://skillicons.dev/icons?i=aws,gcp&perline=2" alt="AWS and GCP" /><br/>
-      <img src="https://img.shields.io/badge/AWS_Bedrock-19D3FF?style=for-the-badge&labelColor=070B1F" alt="AWS_Bedrock" />
-      <img src="https://img.shields.io/badge/Bedrock_AgentCore-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Bedrock_AgentCore" />
-      <img src="https://img.shields.io/badge/Bedrock_Agents-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Bedrock_Agents" />
-      <img src="https://img.shields.io/badge/AWS_Strands_Agents-19D3FF?style=for-the-badge&labelColor=070B1F" alt="AWS_Strands_Agents" />
-      <img src="https://img.shields.io/badge/Vertex_AI-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Vertex_AI" />
-      <img src="https://img.shields.io/badge/Vertex_AI_Agent_Engine-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Vertex_AI_Agent_Engine" />
-      <img src="https://img.shields.io/badge/Google_ADK-19D3FF?style=for-the-badge&labelColor=070B1F" alt="Google_ADK" />
-    </td>
+    <td align="left" valign="top" width="28%"><b>☁️ Cloud AI Platforms</b></td>
+    <td align="left" valign="top"><b>🟧 AWS Bedrock</b> &nbsp;·&nbsp; <b>🧱 Bedrock AgentCore</b> &nbsp;·&nbsp; <b>🤖 Bedrock Agents</b> &nbsp;·&nbsp; <b>🧬 AWS Strands Agents</b> &nbsp;·&nbsp; <b>🔷 Vertex AI</b> &nbsp;·&nbsp; <b>🚀 Vertex AI Agent Engine</b> &nbsp;·&nbsp; <b>🧩 Google ADK</b></td>
   </tr>
   <tr>
-    <td align="right" valign="middle" width="22%"><b>🤖 Agent Frameworks</b></td>
-    <td align="left" valign="middle">
-      <img src="https://img.shields.io/badge/LangGraph-19D3FF?style=for-the-badge&labelColor=070B1F" alt="LangGraph" />
-      <img src="https://img.shields.io/badge/LangChain-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="LangChain" />
-      <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-FF2E97?style=for-the-badge&labelColor=070B1F" alt="OpenAI_Agents_SDK" />
-      <img src="https://img.shields.io/badge/Claude_Agent_SDK-19D3FF?style=for-the-badge&labelColor=070B1F" alt="Claude_Agent_SDK" />
-      <img src="https://img.shields.io/badge/CrewAI-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="CrewAI" />
-      <img src="https://img.shields.io/badge/AutoGen-FF2E97?style=for-the-badge&labelColor=070B1F" alt="AutoGen" />
-      <img src="https://img.shields.io/badge/LlamaIndex-19D3FF?style=for-the-badge&labelColor=070B1F" alt="LlamaIndex" />
-    </td>
+    <td align="left" valign="top" width="28%"><b>🕸️ Agent Frameworks</b></td>
+    <td align="left" valign="top"><b>🕸️ LangGraph</b> &nbsp;·&nbsp; <b>🔗 LangChain</b> &nbsp;·&nbsp; <b>🛠️ OpenAI Agents SDK</b> &nbsp;·&nbsp; <b>🧠 Claude Agent SDK</b> &nbsp;·&nbsp; <b>👥 CrewAI</b> &nbsp;·&nbsp; <b>🔄 AutoGen</b> &nbsp;·&nbsp; <b>📚 LlamaIndex</b></td>
   </tr>
   <tr>
-    <td align="right" valign="middle" width="22%"><b>🔌 Protocols & Tooling</b></td>
-    <td align="left" valign="middle">
-      <img src="https://img.shields.io/badge/MCP-19D3FF?style=for-the-badge&labelColor=070B1F" alt="MCP" />
-      <img src="https://img.shields.io/badge/A2A_Protocol-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="A2A_Protocol" />
-      <img src="https://img.shields.io/badge/Tool_Calling-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Tool_Calling" />
-      <img src="https://img.shields.io/badge/Structured_Outputs-19D3FF?style=for-the-badge&labelColor=070B1F" alt="Structured_Outputs" />
-    </td>
+    <td align="left" valign="top" width="28%"><b>👥 Multi-Agent Systems</b></td>
+    <td align="left" valign="top"><b>🎛️ Orchestrator-Worker</b> &nbsp;·&nbsp; <b>🔀 Agent Handoffs</b> &nbsp;·&nbsp; <b>🗺️ Planner-Executor</b> &nbsp;·&nbsp; <b>🙋 Human-in-the-Loop</b> &nbsp;·&nbsp; <b>🧠 State Management</b></td>
   </tr>
   <tr>
-    <td align="right" valign="middle" width="22%"><b>🧠 Models, RAG & Memory</b></td>
-    <td align="left" valign="middle">
-      <img src="https://img.shields.io/badge/OpenAI-19D3FF?style=for-the-badge&labelColor=070B1F" alt="OpenAI" />
-      <img src="https://img.shields.io/badge/Gemini-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Gemini" />
-      <img src="https://img.shields.io/badge/Claude-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Claude" />
-      <img src="https://img.shields.io/badge/Pinecone-19D3FF?style=for-the-badge&labelColor=070B1F" alt="Pinecone" />
-      <img src="https://img.shields.io/badge/Hybrid_RAG-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Hybrid_RAG" />
-      <img src="https://img.shields.io/badge/Agent_Memory-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Agent_Memory" />
-    </td>
+    <td align="left" valign="top" width="28%"><b>🔌 Protocols & Tooling</b></td>
+    <td align="left" valign="top"><b>🔌 MCP</b> &nbsp;·&nbsp; <b>🤝 A2A</b> &nbsp;·&nbsp; <b>🧰 Tool Calling</b> &nbsp;·&nbsp; <b>📐 Structured Outputs</b></td>
   </tr>
   <tr>
-    <td align="right" valign="middle" width="22%"><b>🎙️ Voice & Evaluation</b></td>
-    <td align="left" valign="middle">
-      <img src="https://img.shields.io/badge/WebSockets-19D3FF?style=for-the-badge&labelColor=070B1F" alt="WebSockets" />
-      <img src="https://img.shields.io/badge/Twilio-7A5CFF?style=for-the-badge&labelColor=070B1F" alt="Twilio" />
-      <img src="https://img.shields.io/badge/Langfuse-FF2E97?style=for-the-badge&labelColor=070B1F" alt="Langfuse" />
-      <img src="https://img.shields.io/badge/LangSmith-19D3FF?style=for-the-badge&labelColor=070B1F" alt="LangSmith" />
-    </td>
+    <td align="left" valign="top" width="28%"><b>🧠 Models, RAG & Memory</b></td>
+    <td align="left" valign="top"><b>✨ OpenAI</b> &nbsp;·&nbsp; <b>♊ Gemini</b> &nbsp;·&nbsp; <b>🟠 Claude</b> &nbsp;·&nbsp; <b>🌲 Pinecone</b> &nbsp;·&nbsp; <b>🔎 Hybrid RAG</b> &nbsp;·&nbsp; <b>💾 Agent Memory</b></td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" width="28%"><b>📡 Streaming & Evaluation</b></td>
+    <td align="left" valign="top"><b>🌐 WebSockets</b> &nbsp;·&nbsp; <b>📊 Langfuse</b> &nbsp;·&nbsp; <b>🧪 LangSmith</b></td>
   </tr>
 </table>
 
